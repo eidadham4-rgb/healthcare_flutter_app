@@ -1,0 +1,567 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Downloads\\WebApplication1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C0280120-2A4F-41EF-ACA2-E26C0D7E5238}|WebApplication1\\ChdApi.csproj|c:\\users\\user\\downloads\\webapplication1\\webapplication1\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0280120-2A4F-41EF-ACA2-E26C0D7E5238}|WebApplication1\\ChdApi.csproj|solutionrelative:webapplication1\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0280120-2A4F-41EF-ACA2-E26C0D7E5238}|WebApplication1\\ChdApi.csproj|c:\\users\\user\\downloads\\webapplication1\\webapplication1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0280120-2A4F-41EF-ACA2-E26C0D7E5238}|WebApplication1\\ChdApi.csproj|solutionrelative:webapplication1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0280120-2A4F-41EF-ACA2-E26C0D7E5238}|WebApplication1\\ChdApi.csproj|c:\\users\\user\\downloads\\webapplication1\\webapplication1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C0280120-2A4F-41EF-ACA2-E26C0D7E5238}|WebApplication1\\ChdApi.csproj|solutionrelative:webapplication1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0280120-2A4F-41EF-ACA2-E26C0D7E5238}|WebApplication1\\ChdApi.csproj|c:\\users\\user\\downloads\\webapplication1\\webapplication1\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C0280120-2A4F-41EF-ACA2-E26C0D7E5238}|WebApplication1\\ChdApi.csproj|solutionrelative:webapplication1\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0280120-2A4F-41EF-ACA2-E26C0D7E5238}|WebApplication1\\ChdApi.csproj|c:\\users\\user\\downloads\\webapplication1\\webapplication1\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0280120-2A4F-41EF-ACA2-E26C0D7E5238}|WebApplication1\\ChdApi.csproj|solutionrelative:webapplication1\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0280120-2A4F-41EF-ACA2-E26C0D7E5238}|WebApplication1\\ChdApi.csproj|c:\\users\\user\\downloads\\webapplication1\\webapplication1\\controllers\\equipmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0280120-2A4F-41EF-ACA2-E26C0D7E5238}|WebApplication1\\ChdApi.csproj|solutionrelative:webapplication1\\controllers\\equipmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0280120-2A4F-41EF-ACA2-E26C0D7E5238}|WebApplication1\\ChdApi.csproj|c:\\users\\user\\downloads\\webapplication1\\webapplication1\\controllers\\contentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0280120-2A4F-41EF-ACA2-E26C0D7E5238}|WebApplication1\\ChdApi.csproj|solutionrelative:webapplication1\\controllers\\contentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0280120-2A4F-41EF-ACA2-E26C0D7E5238}|WebApplication1\\ChdApi.csproj|c:\\users\\user\\downloads\\webapplication1\\webapplication1\\controllers\\contactscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0280120-2A4F-41EF-ACA2-E26C0D7E5238}|WebApplication1\\ChdApi.csproj|solutionrelative:webapplication1\\controllers\\contactscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0280120-2A4F-41EF-ACA2-E26C0D7E5238}|WebApplication1\\ChdApi.csproj|c:\\users\\user\\downloads\\webapplication1\\webapplication1\\controllers\\childsummarycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0280120-2A4F-41EF-ACA2-E26C0D7E5238}|WebApplication1\\ChdApi.csproj|solutionrelative:webapplication1\\controllers\\childsummarycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0280120-2A4F-41EF-ACA2-E26C0D7E5238}|WebApplication1\\ChdApi.csproj|c:\\users\\user\\downloads\\webapplication1\\webapplication1\\controllers\\childrencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0280120-2A4F-41EF-ACA2-E26C0D7E5238}|WebApplication1\\ChdApi.csproj|solutionrelative:webapplication1\\controllers\\childrencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0280120-2A4F-41EF-ACA2-E26C0D7E5238}|WebApplication1\\ChdApi.csproj|c:\\users\\user\\downloads\\webapplication1\\webapplication1\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0280120-2A4F-41EF-ACA2-E26C0D7E5238}|WebApplication1\\ChdApi.csproj|solutionrelative:webapplication1\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0280120-2A4F-41EF-ACA2-E26C0D7E5238}|WebApplication1\\ChdApi.csproj|c:\\users\\user\\downloads\\webapplication1\\webapplication1\\chdapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C0280120-2A4F-41EF-ACA2-E26C0D7E5238}|WebApplication1\\ChdApi.csproj|solutionrelative:webapplication1\\chdapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0280120-2A4F-41EF-ACA2-E26C0D7E5238}|WebApplication1\\ChdApi.csproj|c:\\users\\user\\downloads\\webapplication1\\webapplication1\\models\\contentsection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0280120-2A4F-41EF-ACA2-E26C0D7E5238}|WebApplication1\\ChdApi.csproj|solutionrelative:webapplication1\\models\\contentsection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0280120-2A4F-41EF-ACA2-E26C0D7E5238}|WebApplication1\\ChdApi.csproj|c:\\users\\user\\downloads\\webapplication1\\webapplication1\\models\\weightlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0280120-2A4F-41EF-ACA2-E26C0D7E5238}|WebApplication1\\ChdApi.csproj|solutionrelative:webapplication1\\models\\weightlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0280120-2A4F-41EF-ACA2-E26C0D7E5238}|WebApplication1\\ChdApi.csproj|c:\\users\\user\\downloads\\webapplication1\\webapplication1\\models\\feedinglog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0280120-2A4F-41EF-ACA2-E26C0D7E5238}|WebApplication1\\ChdApi.csproj|solutionrelative:webapplication1\\models\\feedinglog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0280120-2A4F-41EF-ACA2-E26C0D7E5238}|WebApplication1\\ChdApi.csproj|c:\\users\\user\\downloads\\webapplication1\\webapplication1\\models\\contactentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0280120-2A4F-41EF-ACA2-E26C0D7E5238}|WebApplication1\\ChdApi.csproj|solutionrelative:webapplication1\\models\\contactentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0280120-2A4F-41EF-ACA2-E26C0D7E5238}|WebApplication1\\ChdApi.csproj|c:\\users\\user\\downloads\\webapplication1\\webapplication1\\services\\passwordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0280120-2A4F-41EF-ACA2-E26C0D7E5238}|WebApplication1\\ChdApi.csproj|solutionrelative:webapplication1\\services\\passwordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0280120-2A4F-41EF-ACA2-E26C0D7E5238}|WebApplication1\\ChdApi.csproj|c:\\users\\user\\downloads\\webapplication1\\webapplication1\\migrations\\20251226224130_addhospitalinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0280120-2A4F-41EF-ACA2-E26C0D7E5238}|WebApplication1\\ChdApi.csproj|solutionrelative:webapplication1\\migrations\\20251226224130_addhospitalinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0280120-2A4F-41EF-ACA2-E26C0D7E5238}|WebApplication1\\ChdApi.csproj|c:\\users\\user\\downloads\\webapplication1\\webapplication1\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0280120-2A4F-41EF-ACA2-E26C0D7E5238}|WebApplication1\\ChdApi.csproj|solutionrelative:webapplication1\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0280120-2A4F-41EF-ACA2-E26C0D7E5238}|WebApplication1\\ChdApi.csproj|c:\\users\\user\\downloads\\webapplication1\\webapplication1\\controllers\\hospitalinfocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0280120-2A4F-41EF-ACA2-E26C0D7E5238}|WebApplication1\\ChdApi.csproj|solutionrelative:webapplication1\\controllers\\hospitalinfocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0280120-2A4F-41EF-ACA2-E26C0D7E5238}|WebApplication1\\ChdApi.csproj|c:\\users\\user\\downloads\\webapplication1\\webapplication1\\controllers\\userdashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0280120-2A4F-41EF-ACA2-E26C0D7E5238}|WebApplication1\\ChdApi.csproj|solutionrelative:webapplication1\\controllers\\userdashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0280120-2A4F-41EF-ACA2-E26C0D7E5238}|WebApplication1\\ChdApi.csproj|c:\\users\\user\\downloads\\webapplication1\\webapplication1\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0280120-2A4F-41EF-ACA2-E26C0D7E5238}|WebApplication1\\ChdApi.csproj|solutionrelative:webapplication1\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0280120-2A4F-41EF-ACA2-E26C0D7E5238}|WebApplication1\\ChdApi.csproj|c:\\users\\user\\downloads\\webapplication1\\webapplication1\\controllers\\weightscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0280120-2A4F-41EF-ACA2-E26C0D7E5238}|WebApplication1\\ChdApi.csproj|solutionrelative:webapplication1\\controllers\\weightscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0280120-2A4F-41EF-ACA2-E26C0D7E5238}|WebApplication1\\ChdApi.csproj|c:\\users\\user\\downloads\\webapplication1\\webapplication1\\models\\contentitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0280120-2A4F-41EF-ACA2-E26C0D7E5238}|WebApplication1\\ChdApi.csproj|solutionrelative:webapplication1\\models\\contentitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0280120-2A4F-41EF-ACA2-E26C0D7E5238}|WebApplication1\\ChdApi.csproj|c:\\users\\user\\downloads\\webapplication1\\webapplication1\\models\\hospitalinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0280120-2A4F-41EF-ACA2-E26C0D7E5238}|WebApplication1\\ChdApi.csproj|solutionrelative:webapplication1\\models\\hospitalinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0280120-2A4F-41EF-ACA2-E26C0D7E5238}|WebApplication1\\ChdApi.csproj|c:\\users\\user\\downloads\\webapplication1\\webapplication1\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0280120-2A4F-41EF-ACA2-E26C0D7E5238}|WebApplication1\\ChdApi.csproj|solutionrelative:webapplication1\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0280120-2A4F-41EF-ACA2-E26C0D7E5238}|WebApplication1\\ChdApi.csproj|c:\\users\\user\\downloads\\webapplication1\\webapplication1\\controllers\\oxygencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0280120-2A4F-41EF-ACA2-E26C0D7E5238}|WebApplication1\\ChdApi.csproj|solutionrelative:webapplication1\\controllers\\oxygencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0280120-2A4F-41EF-ACA2-E26C0D7E5238}|WebApplication1\\ChdApi.csproj|c:\\users\\user\\downloads\\webapplication1\\webapplication1\\controllers\\feedingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0280120-2A4F-41EF-ACA2-E26C0D7E5238}|WebApplication1\\ChdApi.csproj|solutionrelative:webapplication1\\controllers\\feedingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0280120-2A4F-41EF-ACA2-E26C0D7E5238}|WebApplication1\\ChdApi.csproj|c:\\users\\user\\downloads\\webapplication1\\webapplication1\\data\\appdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0280120-2A4F-41EF-ACA2-E26C0D7E5238}|WebApplication1\\ChdApi.csproj|solutionrelative:webapplication1\\data\\appdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0280120-2A4F-41EF-ACA2-E26C0D7E5238}|WebApplication1\\ChdApi.csproj|c:\\users\\user\\downloads\\webapplication1\\webapplication1\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0280120-2A4F-41EF-ACA2-E26C0D7E5238}|WebApplication1\\ChdApi.csproj|solutionrelative:webapplication1\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0280120-2A4F-41EF-ACA2-E26C0D7E5238}|WebApplication1\\ChdApi.csproj|c:\\users\\user\\downloads\\webapplication1\\webapplication1\\models\\feedingtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0280120-2A4F-41EF-ACA2-E26C0D7E5238}|WebApplication1\\ChdApi.csproj|solutionrelative:webapplication1\\models\\feedingtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0280120-2A4F-41EF-ACA2-E26C0D7E5238}|WebApplication1\\ChdApi.csproj|c:\\users\\user\\downloads\\webapplication1\\webapplication1\\models\\oxygenlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0280120-2A4F-41EF-ACA2-E26C0D7E5238}|WebApplication1\\ChdApi.csproj|solutionrelative:webapplication1\\models\\oxygenlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0280120-2A4F-41EF-ACA2-E26C0D7E5238}|WebApplication1\\ChdApi.csproj|c:\\users\\user\\downloads\\webapplication1\\webapplication1\\models\\equipmentitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0280120-2A4F-41EF-ACA2-E26C0D7E5238}|WebApplication1\\ChdApi.csproj|solutionrelative:webapplication1\\models\\equipmentitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0280120-2A4F-41EF-ACA2-E26C0D7E5238}|WebApplication1\\ChdApi.csproj|c:\\users\\user\\downloads\\webapplication1\\webapplication1\\models\\chaild.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0280120-2A4F-41EF-ACA2-E26C0D7E5238}|WebApplication1\\ChdApi.csproj|solutionrelative:webapplication1\\models\\chaild.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\WebApplication1\\WebApplication1\\Program.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\WebApplication1\\WebApplication1\\Program.cs",
+              "RelativeToolTip": "WebApplication1\\Program.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAAEMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T15:56:45.658Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\WebApplication1\\WebApplication1\\appsettings.json",
+              "RelativeDocumentMoniker": "WebApplication1\\appsettings.json",
+              "ToolTip": "C:\\Users\\User\\Downloads\\WebApplication1\\WebApplication1\\appsettings.json",
+              "RelativeToolTip": "WebApplication1\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-26T15:56:30.213Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\WebApplication1\\WebApplication1\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\WeatherForecast.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\WebApplication1\\WebApplication1\\WeatherForecast.cs",
+              "RelativeToolTip": "WebApplication1\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T16:16:27.138Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "FeedingLog.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\WebApplication1\\WebApplication1\\models\\FeedingLog.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\models\\FeedingLog.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\WebApplication1\\WebApplication1\\models\\FeedingLog.cs",
+              "RelativeToolTip": "WebApplication1\\models\\FeedingLog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T16:05:18.411Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ContactEntry.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\WebApplication1\\WebApplication1\\models\\ContactEntry.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\models\\ContactEntry.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\WebApplication1\\WebApplication1\\models\\ContactEntry.cs",
+              "RelativeToolTip": "WebApplication1\\models\\ContactEntry.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAwwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T22:18:10.211Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "WeightLog.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\WebApplication1\\WebApplication1\\models\\WeightLog.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\models\\WeightLog.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\WebApplication1\\WebApplication1\\models\\WeightLog.cs",
+              "RelativeToolTip": "WebApplication1\\models\\WeightLog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T16:04:20.407Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ContentSection.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\WebApplication1\\WebApplication1\\models\\ContentSection.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\models\\ContentSection.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\WebApplication1\\WebApplication1\\models\\ContentSection.cs",
+              "RelativeToolTip": "WebApplication1\\models\\ContentSection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T22:43:28.194Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ContentController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\WebApplication1\\WebApplication1\\Controllers\\ContentController.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Controllers\\ContentController.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\WebApplication1\\WebApplication1\\Controllers\\ContentController.cs",
+              "RelativeToolTip": "WebApplication1\\Controllers\\ContentController.cs",
+              "ViewState": "AgIAAOoAAAAAAAAAAAAAAMAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T22:44:51.253Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ChildrenController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\WebApplication1\\WebApplication1\\Controllers\\ChildrenController.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Controllers\\ChildrenController.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\WebApplication1\\WebApplication1\\Controllers\\ChildrenController.cs",
+              "RelativeToolTip": "WebApplication1\\Controllers\\ChildrenController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACMAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T21:48:49.513Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\WebApplication1\\WebApplication1\\models\\User.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\models\\User.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\WebApplication1\\WebApplication1\\models\\User.cs",
+              "RelativeToolTip": "WebApplication1\\models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T15:59:06.384Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\WebApplication1\\WebApplication1\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "WebApplication1\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\User\\Downloads\\WebApplication1\\WebApplication1\\Properties\\launchSettings.json",
+              "RelativeToolTip": "WebApplication1\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAqwCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-28T14:55:03.865Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ChildSummaryController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\WebApplication1\\WebApplication1\\Controllers\\ChildSummaryController.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Controllers\\ChildSummaryController.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\WebApplication1\\WebApplication1\\Controllers\\ChildSummaryController.cs",
+              "RelativeToolTip": "WebApplication1\\Controllers\\ChildSummaryController.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAAAGQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T21:57:34.195Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\WebApplication1\\WebApplication1\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\WebApplication1\\WebApplication1\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "WebApplication1\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAAAHgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T16:31:11.197Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EquipmentController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\WebApplication1\\WebApplication1\\Controllers\\EquipmentController.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Controllers\\EquipmentController.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\WebApplication1\\WebApplication1\\Controllers\\EquipmentController.cs",
+              "RelativeToolTip": "WebApplication1\\Controllers\\EquipmentController.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAkwEgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T21:55:14.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ContactsController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\WebApplication1\\WebApplication1\\Controllers\\ContactsController.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Controllers\\ContactsController.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\WebApplication1\\WebApplication1\\Controllers\\ContactsController.cs",
+              "RelativeToolTip": "WebApplication1\\Controllers\\ContactsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T22:27:37.916Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "PasswordHasher.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\WebApplication1\\WebApplication1\\Services\\PasswordHasher.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Services\\PasswordHasher.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\WebApplication1\\WebApplication1\\Services\\PasswordHasher.cs",
+              "RelativeToolTip": "WebApplication1\\Services\\PasswordHasher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T16:26:09.158Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ChdApi.csproj",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\WebApplication1\\WebApplication1\\ChdApi.csproj",
+              "RelativeDocumentMoniker": "WebApplication1\\ChdApi.csproj",
+              "ToolTip": "C:\\Users\\User\\Downloads\\WebApplication1\\WebApplication1\\ChdApi.csproj",
+              "RelativeToolTip": "WebApplication1\\ChdApi.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-26T16:12:58.079Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "20251226224130_AddHospitalInfo.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\WebApplication1\\WebApplication1\\Migrations\\20251226224130_AddHospitalInfo.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Migrations\\20251226224130_AddHospitalInfo.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\WebApplication1\\WebApplication1\\Migrations\\20251226224130_AddHospitalInfo.cs",
+              "RelativeToolTip": "WebApplication1\\Migrations\\20251226224130_AddHospitalInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T16:19:48.595Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\WebApplication1\\WebApplication1\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\WebApplication1\\WebApplication1\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "WebApplication1\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T21:34:19.669Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "WeightsController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\WebApplication1\\WebApplication1\\Controllers\\WeightsController.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Controllers\\WeightsController.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\WebApplication1\\WebApplication1\\Controllers\\WeightsController.cs",
+              "RelativeToolTip": "WebApplication1\\Controllers\\WeightsController.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAkwEcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T21:51:51.621Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\WebApplication1\\WebApplication1\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\WebApplication1\\WebApplication1\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "WebApplication1\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAkwCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T21:48:25.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "UserDashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\WebApplication1\\WebApplication1\\Controllers\\UserDashboardController.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Controllers\\UserDashboardController.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\WebApplication1\\WebApplication1\\Controllers\\UserDashboardController.cs",
+              "RelativeToolTip": "WebApplication1\\Controllers\\UserDashboardController.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAwFYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T22:11:38.755Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "HospitalInfoController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\WebApplication1\\WebApplication1\\Controllers\\HospitalInfoController.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Controllers\\HospitalInfoController.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\WebApplication1\\WebApplication1\\Controllers\\HospitalInfoController.cs",
+              "RelativeToolTip": "WebApplication1\\Controllers\\HospitalInfoController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T22:40:59.917Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "HospitalInfo.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\WebApplication1\\WebApplication1\\models\\HospitalInfo.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\models\\HospitalInfo.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\WebApplication1\\WebApplication1\\models\\HospitalInfo.cs",
+              "RelativeToolTip": "WebApplication1\\models\\HospitalInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T22:39:46.9Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\WebApplication1\\WebApplication1\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\WebApplication1\\WebApplication1\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "WebApplication1\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAwwC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T16:10:33.501Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ContentItem.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\WebApplication1\\WebApplication1\\models\\ContentItem.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\models\\ContentItem.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\WebApplication1\\WebApplication1\\models\\ContentItem.cs",
+              "RelativeToolTip": "WebApplication1\\models\\ContentItem.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAwwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T22:43:50.814Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "AppDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\WebApplication1\\WebApplication1\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Migrations\\AppDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\WebApplication1\\WebApplication1\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeToolTip": "WebApplication1\\Migrations\\AppDbContextModelSnapshot.cs",
+              "ViewState": "AgIAALYBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T22:19:18.439Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "OxygenController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\WebApplication1\\WebApplication1\\Controllers\\OxygenController.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Controllers\\OxygenController.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\WebApplication1\\WebApplication1\\Controllers\\OxygenController.cs",
+              "RelativeToolTip": "WebApplication1\\Controllers\\OxygenController.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAkwEgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T21:56:12.623Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "FeedingController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\WebApplication1\\WebApplication1\\Controllers\\FeedingController.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Controllers\\FeedingController.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\WebApplication1\\WebApplication1\\Controllers\\FeedingController.cs",
+              "RelativeToolTip": "WebApplication1\\Controllers\\FeedingController.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAAAEgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T21:55:44.306Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "FeedingType.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\WebApplication1\\WebApplication1\\models\\FeedingType.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\models\\FeedingType.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\WebApplication1\\WebApplication1\\models\\FeedingType.cs",
+              "RelativeToolTip": "WebApplication1\\models\\FeedingType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T16:04:52.094Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "OxygenLog.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\WebApplication1\\WebApplication1\\models\\OxygenLog.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\models\\OxygenLog.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\WebApplication1\\WebApplication1\\models\\OxygenLog.cs",
+              "RelativeToolTip": "WebApplication1\\models\\OxygenLog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T16:05:51.339Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "EquipmentItem.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\WebApplication1\\WebApplication1\\models\\EquipmentItem.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\models\\EquipmentItem.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\WebApplication1\\WebApplication1\\models\\EquipmentItem.cs",
+              "RelativeToolTip": "WebApplication1\\models\\EquipmentItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T16:06:43.755Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Chaild.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\WebApplication1\\WebApplication1\\models\\Chaild.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\models\\Chaild.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\WebApplication1\\WebApplication1\\models\\Chaild.cs",
+              "RelativeToolTip": "WebApplication1\\models\\Chaild.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T15:59:52.653Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "AppDbContextFactory.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Downloads\\WebApplication1\\WebApplication1\\Data\\AppDbContextFactory.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Data\\AppDbContextFactory.cs",
+              "ToolTip": "C:\\Users\\User\\Downloads\\WebApplication1\\WebApplication1\\Data\\AppDbContextFactory.cs",
+              "RelativeToolTip": "WebApplication1\\Data\\AppDbContextFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T20:59:51.257Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

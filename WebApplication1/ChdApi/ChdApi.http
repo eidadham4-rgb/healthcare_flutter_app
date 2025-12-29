@@ -1,0 +1,6 @@
+@ChdApi_HostAddress = http://localhost:5025
+
+GET {{ChdApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
